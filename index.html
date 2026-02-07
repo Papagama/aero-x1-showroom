@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AERO X1 | Премиальный Шоурум Электроники</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1173d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "graphite": "#2d3436",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Manrope', sans-serif;
+                -webkit-font-smoothing: antialiased;
+            }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }.reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+            filter: blur(5px);
+            will-change: transform, opacity, filter;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+            filter: blur(0);
+        }.delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-graphite dark:text-slate-100 selection:bg-primary selection:text-white">
+<header class="fixed top-0 w-full z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-xl border-b border-gray-100 dark:border-gray-800">
+<div class="max-w-[1440px] mx-auto px-8 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3" href="#">
+<span class="material-symbols-outlined text-primary text-3xl">architecture</span>
+<h1 class="text-xl font-bold tracking-tighter uppercase">AERO X1</h1>
+</a>
+</div>
+<nav class="hidden xl:flex items-center gap-10">
+<a class="text-[11px] font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors" href="#philosophy">Философия</a>
+<a class="text-[11px] font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors" href="#engineering">Инженерия</a>
+<a class="text-[11px] font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors" href="#showroom">Шоурум</a>
+<a class="text-[11px] font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors" href="#specs">Характеристики</a>
+<a class="text-[11px] font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors" href="#support">Поддержка</a>
+<a class="text-[11px] font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors" href="#shop">Магазин</a>
+</nav>
+<div class="flex items-center gap-8">
+<button class="material-symbols-outlined text-xl hover:text-primary transition-colors">search</button>
+<button class="bg-graphite text-white dark:bg-white dark:text-graphite px-8 py-2.5 rounded-sm text-[11px] font-black uppercase tracking-[0.2em] hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-all">
+                Заказать
+            </button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<section class="min-h-[90vh] flex flex-col lg:flex-row items-stretch overflow-hidden">
+<div class="lg:w-1/2 bg-gray-200 dark:bg-gray-900 relative reveal">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFRITD4EoNzEu6X6-S_mY5r_OiO6oMaI9f5KeLqzgfvQ90r6BAQz6pBDsvFZ5oUtrCNuZFt6fBugJgZIDHM4XJ1GKs8Xt-5LQ4QqGGJGxHymzuFYUJxYn07STyBh1eQRYP3I43W1-boZyA7MRuxXTIeYt4f5NUCtTqYzbpFH543rBDNZbh-66tULzYo6C6fb5GBPQUdVkBJg3R3_g_VDCiRgbm5hN8GUS5M9uv_QeHHodZ2i56EcBBXaUHUf5eZg6KjXUK7zV9_YPb');"></div>
+<div class="absolute bottom-10 left-10 flex gap-2">
+<span class="w-12 h-[2px] bg-primary"></span>
+<span class="w-12 h-[2px] bg-gray-400/50"></span>
+<span class="w-12 h-[2px] bg-gray-400/50"></span>
+</div>
+</div>
+<div class="lg:w-1/2 flex flex-col justify-center px-10 lg:px-24 py-20 bg-background-light dark:bg-background-dark reveal delay-200">
+<div class="max-w-xl">
+<span class="text-primary font-bold tracking-[0.3em] uppercase text-xs mb-6 block">Новая эра точности</span>
+<h1 class="text-6xl lg:text-8xl font-extralight tracking-tighter leading-none mb-8 text-slate-900 dark:text-white">
+                    Форма <br/>Следует <br/><span class="font-bold italic">Чувствам.</span>
+</h1>
+<p class="text-lg lg:text-xl text-gray-500 dark:text-gray-400 font-light leading-relaxed mb-10">
+                    За кремнием и графитом скрывается душа. AERO X1 — это не просто инструмент; это воплощение технической поэзии, созданное, чтобы стать частью вашего образа жизни.
+                </p>
+<div class="flex items-center gap-8">
+<a class="group flex items-center gap-3 text-sm font-bold uppercase tracking-widest" href="#specs">
+                        Характеристики
+                        <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+<div class="h-px w-24 bg-gray-300 dark:bg-gray-700"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-white dark:bg-slate-900 py-24 border-y border-gray-100 dark:border-gray-800 reveal scroll-mt-20" id="specs">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-24">
+<div class="flex flex-col gap-4 border-l border-gray-100 dark:border-gray-800 pl-8 reveal delay-100">
+<p class="text-primary text-xs font-black uppercase tracking-widest">Задержка</p>
+<p class="text-5xl font-light tracking-tighter text-slate-900 dark:text-white">0.4<span class="text-xl ml-1 text-gray-400">мс</span></p>
+<p class="text-sm text-gray-500 font-medium">Мгновенный отклик для безупречной точности движений.</p>
+</div>
+<div class="flex flex-col gap-4 border-l border-gray-100 dark:border-gray-800 pl-8 reveal delay-200">
+<p class="text-primary text-xs font-black uppercase tracking-widest">Разрешение</p>
+<p class="text-5xl font-light tracking-tighter text-slate-900 dark:text-white">8K<span class="text-xl ml-1 text-gray-400">UHD</span></p>
+<p class="text-sm text-gray-500 font-medium">Более 33 миллионов пикселей, выверенных до мельчайших деталей.</p>
+</div>
+<div class="flex flex-col gap-4 border-l border-gray-100 dark:border-gray-800 pl-8 reveal delay-300">
+<p class="text-primary text-xs font-black uppercase tracking-widest">Материалы</p>
+<p class="text-5xl font-light tracking-tighter text-slate-900 dark:text-white">Aerospace</p>
+<p class="text-sm text-gray-500 font-medium">Выточен из цельного блока графитового сплава.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="min-h-[70vh] flex flex-col lg:flex-row-reverse items-stretch bg-white dark:bg-slate-950 overflow-hidden reveal scroll-mt-20" id="engineering">
+<div class="lg:w-1/2 bg-gray-100 dark:bg-gray-800 relative reveal">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAP8TJQ_2Cssi2iD8DGlGH2MosrI1pN5ptKm-z38-SL0AcsXYxStZqzOTMeqTfe-nhyKbDZm-6DlHhMoUG069NAr1qJtngQdmwbRPLKNSofvuCM_0_6dTNQrex2ipETFANbGVl-ees5YiM3uw2mAOcNgg5QnpCdQ1xBKK_ts2yVvQw6PnoUcrCWuVn2uLQTgCUd07ycGIFdz9YPTV5ppIywgNchm2gNxUbznv46dN5SpD0OfSg6B9FeivylohsYORqqBX7spHiT3FMq');"></div>
+</div>
+<div class="lg:w-1/2 flex flex-col justify-center px-10 lg:px-24 py-20 reveal delay-200">
+<div class="max-w-lg">
+<span class="text-primary font-bold tracking-[0.3em] uppercase text-xs mb-6 block">Мастерство</span>
+<h2 class="text-5xl font-extralight tracking-tighter leading-tight mb-8 text-slate-900 dark:text-white">
+                    Искусство <br/><span class="font-bold">точности.</span>
+</h2>
+<p class="text-lg text-gray-500 dark:text-gray-400 font-light leading-relaxed">
+                    Каждый компонент проходит многоступенчатую обработку. Мы используем прецизионное оборудование для создания текстур, которые приятно ощущать кончиками пальцев. Это не просто инженерия — это мануфактурный подход к цифровой эпохе.
+                </p>
+</div>
+</div>
+</section>
+<section class="py-32 bg-background-light dark:bg-background-dark reveal scroll-mt-20" id="philosophy">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<div class="mb-24 reveal">
+<span class="text-primary font-bold tracking-[0.3em] uppercase text-xs mb-6 block">Акустика</span>
+<h2 class="text-5xl md:text-6xl font-extralight tracking-tighter text-slate-900 dark:text-white mb-6">Философия Звука</h2>
+<div class="h-px w-24 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="space-y-4 reveal delay-100">
+<span class="material-symbols-outlined text-4xl text-primary font-extralight">graphic_eq</span>
+<h3 class="text-xl font-medium tracking-tight">Чистота</h3>
+<p class="text-gray-500 dark:text-gray-400 font-light">Полное отсутствие искажений даже на предельной громкости.</p>
+</div>
+<div class="space-y-4 reveal delay-200">
+<span class="material-symbols-outlined text-4xl text-primary font-extralight">waves</span>
+<h3 class="text-xl font-medium tracking-tight">Глубина</h3>
+<p class="text-gray-500 dark:text-gray-400 font-light">Объемная сцена, создающая эффект полного присутствия.</p>
+</div>
+<div class="space-y-4 reveal delay-300">
+<span class="material-symbols-outlined text-4xl text-primary font-extralight">filter_vintage</span>
+<h3 class="text-xl font-medium tracking-tight">Гармония</h3>
+<p class="text-gray-500 dark:text-gray-400 font-light">Баланс частот, выверенный профессиональными дирижерами.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-white dark:bg-slate-900 overflow-hidden reveal scroll-mt-20" id="showroom">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row gap-20 items-center">
+<div class="w-full md:w-1/2 reveal">
+<div class="aspect-[4/5] bg-gray-200 dark:bg-gray-800 rounded-xl overflow-hidden shadow-2xl">
+<div class="w-full h-full bg-cover bg-center grayscale hover:grayscale-0 transition-all duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCTWU6UCmCASLbtP1m3zasqSZF2lG6QqSBWbXFRp03W1wtnD-YrNRXF0JgQWDDwDmy2a8Q8lMq3H9dcU8lMJI-rth4yDZW41-qg6oxdBD7XdDr2vykxZUUfOi7uW0R_ioTpKK7PxQ8zlN9q2xOTM2sTSYl6MrXmqlYgARmItyhJ_HEQVJSnEMjxMxr1V-wo9uFKP2F31AHU-QZqkRPGAKGx7qlZTqP8pwQ8w-5n-2YT3UBzNvP-2ZJer26CgpkvrUFEv_DkRLYaTN6c');"></div>
+</div>
+</div>
+<div class="w-full md:w-1/2 reveal delay-200">
+<h2 class="text-4xl font-extralight tracking-tight mb-8 text-slate-900 dark:text-white leading-tight">
+                        Нарратив <span class="font-bold">Формы</span>
+</h2>
+<div class="space-y-6 text-gray-500 dark:text-gray-400 leading-relaxed text-lg font-light">
+<p>
+                            Рожденный на стыке архитектурной строгости и органической плавности. Каждая кривая имеет значение, каждая линия рассказывает историю мастерства.
+                        </p>
+<p>
+                            Мы не просто создали устройство; мы изваяли опыт, который растворяется в пространстве, при этом притягивая взгляды. Тактильный отклик графитовых регуляторов обеспечивает связь, которую редко встретишь в цифровую эпоху.
+                        </p>
+<div class="pt-8">
+<ul class="space-y-4">
+<li class="flex items-center gap-4 reveal delay-100">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-bold uppercase tracking-widest">Экологичные материалы</span>
+</li>
+<li class="flex items-center gap-4 reveal delay-200">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-bold uppercase tracking-widest">Модульная архитектура</span>
+</li>
+<li class="flex items-center gap-4 reveal delay-300">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-bold uppercase tracking-widest">20 лет жизненного цикла</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="pb-32 px-6 reveal scroll-mt-20" id="gallery">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6">
+<div class="md:col-span-8 aspect-video bg-gray-200 dark:bg-gray-800 rounded-xl overflow-hidden reveal" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDTfy3j9ZqEUKzzmFdI5IONYAFJ9cxMWrx8wSOAD0eLlSg1U32dGclxYbQWgXcA7d4OUVjPyc0zHV7QtpRJcnhgYSPdXYDoLjqH_24JrxbYIeAtFE4ZNl9NzNl-4pHsTaWbB1j88qUCc2Z1s242opMFfpCsykpmTWImQhGM334GrhHS-W3XPLgxwiKuj8uMRE4ZtpgKq6AECuLlZCsI8IO5Y8IxXbeIBiDtl0xF_xE_EnTot3T7c1HP4XgmivR0g4ps4n_SrIUGgF0o'); background-size: cover; background-position: center;"></div>
+<div class="md:col-span-4 aspect-video md:aspect-auto bg-primary flex flex-col justify-end p-10 rounded-xl text-white reveal delay-100">
+<h3 class="text-3xl font-light mb-4">Безупречный <br/>Инжиниринг.</h3>
+<p class="text-sm opacity-80 mb-6">Откройте для себя будущее эстетики рабочего пространства с экосистемой AERO X1.</p>
+<button class="bg-white text-primary px-6 py-3 rounded-lg text-xs font-black uppercase tracking-widest self-start transition-transform hover:scale-105">Галерея</button>
+</div>
+<div class="md:col-span-4 aspect-square bg-gray-200 dark:bg-gray-800 rounded-xl overflow-hidden reveal delay-200" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAP8TJQ_2Cssi2iD8DGlGH2MosrI1pN5ptKm-z38-SL0AcsXYxStZqzOTMeqTfe-nhyKbDZm-6DlHhMoUG069NAr1qJtngQdmwbRPLKNSofvuCM_0_6dTNQrex2ipETFANbGVl-ees5YiM3uw2mAOcNgg5QnpCdQ1xBKK_ts2yVvQw6PnoUcrCWuVn2uLQTgCUd07ycGIFdz9YPTV5ppIywgNchm2gNxUbznv46dN5SpD0OfSg6B9FeivylohsYORqqBX7spHiT3FMq'); background-size: cover; background-position: center;"></div>
+<div class="md:col-span-8 aspect-[21/9] bg-gray-100 dark:bg-slate-800 rounded-xl flex items-center justify-center p-10 reveal delay-300">
+<div class="text-center max-w-lg">
+<span class="material-symbols-outlined text-6xl text-primary/30 mb-6">diamond</span>
+<h4 class="text-2xl font-light text-slate-900 dark:text-white mb-4">Искусство сокращения</h4>
+<p class="text-gray-500 text-sm italic">«Простота — это высшая степень искушенности. Мы убрали лишний шум, чтобы вы могли услышать суть». — Леонардо да Винчи</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-slate-900 text-white overflow-hidden relative reveal scroll-mt-20" id="shop">
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.15) 1px, transparent 0); background-size: 40px 40px;"></div>
+<div class="max-w-4xl mx-auto px-6 text-center relative z-10 reveal">
+<h2 class="text-5xl md:text-7xl font-extralight tracking-tighter mb-8">Готовы к <span class="text-primary font-bold">Будущему?</span></h2>
+<p class="text-xl text-slate-400 mb-12 font-light">Ограниченная стартовая серия. Зарезервируйте свое место в следующем поколении превосходства.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="bg-primary text-white px-12 py-5 rounded-xl text-lg font-bold tracking-widest hover:scale-105 transition-transform">
+                    ЗАРЕЗЕРВИРОВАТЬ
+                </button>
+<button class="border border-slate-700 hover:bg-slate-800 px-12 py-5 rounded-xl text-lg font-bold tracking-widest transition-colors">
+                    СВЯЗАТЬСЯ С ДИЗАЙНЕРОМ
+                </button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-background-light dark:bg-background-dark py-20 border-t border-gray-200 dark:border-gray-800 reveal scroll-mt-20" id="support">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-12 mb-20">
+<div class="col-span-2">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary">architecture</span>
+<span class="text-xl font-black tracking-tighter uppercase">AERO X1</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 max-w-xs leading-relaxed">
+                    Бутиковый подход к высокотехнологичной электронике. Разработано в Копенгагене. Создано для мира.
+                </p>
+</div>
+<div>
+<h5 class="text-xs font-black uppercase tracking-widest mb-6">Продукт</h5>
+<ul class="space-y-4 text-sm text-gray-500">
+<li><a class="hover:text-primary transition-colors" href="#">Обзор</a></li>
+<li><a class="hover:text-primary transition-colors" href="#specs">Характеристики</a></li>
+<li><a class="hover:text-primary transition-colors" href="#showroom">История дизайна</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-xs font-black uppercase tracking-widest mb-6">Компания</h5>
+<ul class="space-y-4 text-sm text-gray-500">
+<li><a class="hover:text-primary transition-colors" href="#">О нас</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Пресса</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Контакты</a></li>
+</ul>
+</div>
+<div class="col-span-2 lg:col-span-1">
+<h5 class="text-xs font-black uppercase tracking-widest mb-6">Рассылка</h5>
+<div class="flex">
+<input class="bg-white dark:bg-slate-800 border-none rounded-l-lg text-sm w-full focus:ring-1 focus:ring-primary" placeholder="Email" type="email"/>
+<button class="bg-primary px-4 rounded-r-lg">
+<span class="material-symbols-outlined text-white">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-gray-100 dark:border-gray-800">
+<p class="text-xs text-gray-400 uppercase tracking-widest">© 2024 Aero Dynamics. Все права защищены.</p>
+<div class="flex gap-8 mt-6 md:mt-0">
+<a class="text-xs text-gray-400 uppercase tracking-widest hover:text-primary transition-colors" href="#">Конфиденциальность</a>
+<a class="text-xs text-gray-400 uppercase tracking-widest hover:text-primary transition-colors" href="#">Условия</a>
+<a class="text-xs text-gray-400 uppercase tracking-widest hover:text-primary transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px"
+    };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+    document.querySelectorAll('.reveal').forEach(el => {
+        observer.observe(el);
+    });
+</script>
+</body></html>
